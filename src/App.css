@@ -5,6 +5,65 @@
   text-align: center;
 }
 
+.navbar {
+  background-color: #333;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.navbar li a:hover {
+  text-decoration: underline;
+}
+
+.sidebar {
+  height: 100vh;            /* A altura da sidebar será 100% da altura da janela do navegador */
+  width: 250px;             /* A largura fixa da sidebar será 250 pixels */
+  position: fixed;          /* Faz com que a sidebar fique "presa" na tela, mesmo ao rolar a página */
+  top: 0;                   /* Alinha o topo da sidebar ao topo da tela */
+  left: 0;                  /* Alinha a sidebar à esquerda da tela */
+  background-color: #333;   /* Define a cor de fundo (um cinza escuro) */
+  padding-top: 20px;        /* Espaço interno no topo (para afastar os itens do topo) */
+}
+
+.sidebar a {
+  padding: 15px 20px;       /* Espaço interno: 15px em cima/baixo, 20px nas laterais */
+  text-decoration: none;    /* Remove o sublinhado padrão dos links */
+  font-size: 18px;          /* Tamanho da fonte dos links */
+  color: #fff;              /* Cor do texto: branco */
+  display: block;           /* Faz o link ocupar toda a largura disponível (vira um "bloco") */
+}
+
+.sidebar a:hover {
+  background-color: #575757;
+}
+
+.main-content {
+  margin-left: 250px;  /* Empurra o conteúdo 250px para a direita, igual à largura da sidebar */
+  padding: 20px;       /* Adiciona espaço interno ao redor do conteúdo */
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
